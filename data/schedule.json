@@ -1,0 +1,162 @@
+[
+  {
+    "id": "wake",
+    "time": "07:30",
+    "title": "Wake Up",
+    "category": "wake",
+    "notes": "No phone for 10 min. Drink 700ml water."
+  },
+  {
+    "id": "morning-water",
+    "time": "07:35",
+    "title": "Drink 700ml Water",
+    "category": "hydration"
+  },
+  {
+    "id": "freshen-up",
+    "time": "07:40",
+    "title": "Freshen Up + Light Stretching",
+    "category": "health"
+  },
+  {
+    "id": "breakfast",
+    "time": "08:00",
+    "title": "Breakfast",
+    "category": "meal",
+    "notes": "High protein: eggs, oats, milk, banana"
+  },
+  {
+    "id": "walk-after-breakfast",
+    "time": "08:30",
+    "title": "10 Min Walk After Breakfast",
+    "category": "health",
+    "notes": "Anti-bloating: don't sit immediately"
+  },
+  {
+    "id": "work-start",
+    "time": "09:00",
+    "endTime": "13:00",
+    "title": "Work Block 1",
+    "category": "work",
+    "days": [1, 2, 3, 4, 5],
+    "notes": "Deep focus. Phone on DND."
+  },
+  {
+    "id": "mid-morning-water",
+    "time": "10:30",
+    "title": "Drink Water + Stand Up",
+    "category": "hydration",
+    "notes": "Stretch for 2 min"
+  },
+  {
+    "id": "lunch",
+    "time": "13:00",
+    "title": "Lunch",
+    "category": "meal",
+    "notes": "Dal, rice, sabzi, curd. Moderate portion."
+  },
+  {
+    "id": "walk-after-lunch",
+    "time": "13:30",
+    "title": "10 Min Walk After Lunch",
+    "category": "health",
+    "notes": "Anti-bloating: walk before sitting"
+  },
+  {
+    "id": "afternoon-water",
+    "time": "14:00",
+    "title": "Drink Water",
+    "category": "hydration"
+  },
+  {
+    "id": "work-block-2",
+    "time": "14:00",
+    "endTime": "18:00",
+    "title": "Work Block 2",
+    "category": "work",
+    "days": [1, 2, 3, 4, 5]
+  },
+  {
+    "id": "evening-snack",
+    "time": "16:30",
+    "title": "Evening Snack",
+    "category": "meal",
+    "notes": "Greek yogurt, peanuts, or fruit"
+  },
+  {
+    "id": "pre-workout",
+    "time": "17:15",
+    "title": "Pre Workout Meal",
+    "category": "meal",
+    "days": [1, 2, 3, 4, 5, 6],
+    "notes": "Banana + black coffee or whey shake"
+  },
+  {
+    "id": "gym",
+    "time": "18:00",
+    "endTime": "19:15",
+    "title": "Gym Session",
+    "category": "gym",
+    "days": [1, 2, 3, 4, 5, 6],
+    "notes": "Push / Pull / Legs rotation"
+  },
+  {
+    "id": "recovery-sunday",
+    "time": "18:00",
+    "endTime": "19:00",
+    "title": "Active Recovery",
+    "category": "recovery",
+    "days": [0],
+    "notes": "Light walk, foam rolling, stretching"
+  },
+  {
+    "id": "post-workout",
+    "time": "19:30",
+    "title": "Post Workout Meal",
+    "category": "meal",
+    "days": [1, 2, 3, 4, 5, 6],
+    "notes": "Whey protein + banana"
+  },
+  {
+    "id": "evening-water",
+    "time": "19:45",
+    "title": "Drink Water",
+    "category": "hydration"
+  },
+  {
+    "id": "dinner",
+    "time": "20:30",
+    "title": "Dinner",
+    "category": "meal",
+    "notes": "Light dinner: paneer/tofu, roti, salad"
+  },
+  {
+    "id": "walk-after-dinner",
+    "time": "21:00",
+    "title": "10 Min Walk After Dinner",
+    "category": "health",
+    "notes": "Anti-bloating: never lie down after eating"
+  },
+  {
+    "id": "ielts-study",
+    "time": "21:30",
+    "endTime": "23:00",
+    "title": "IELTS Study",
+    "category": "study",
+    "notes": "Reading, writing, or listening practice"
+  },
+  {
+    "id": "sleep-prep",
+    "time": "23:00",
+    "title": "Sleep Preparation",
+    "category": "sleep",
+    "notes": "No screens. Dim lights. Journal."
+  },
+  {
+    "id": "sleep",
+    "time": "23:30",
+    "title": "Sleep",
+    "category": "sleep",
+    "notes": "Target 7.5-8 hours"
+  }
+]

@@ -1,0 +1,235 @@
+[
+  {
+    "label": "PUSH",
+    "dayNumbers": [1, 4],
+    "muscleGroups": [
+      {
+        "name": "Chest",
+        "exercises": [
+          {
+            "name": "Incline Dumbbell Press",
+            "sets": 4,
+            "reps": "10-12",
+            "videoUrl": "https://www.youtube.com/watch?v=8iPEnn-ltC8",
+            "notes": "30-degree incline, controlled tempo"
+          },
+          {
+            "name": "Flat Chest Press (Machine)",
+            "sets": 3,
+            "reps": "10-12",
+            "videoUrl": "https://www.youtube.com/watch?v=xUm0BiZCWlQ",
+            "notes": "Full ROM, squeeze at top"
+          },
+          {
+            "name": "Pec Deck Fly",
+            "sets": 3,
+            "reps": "12-15",
+            "videoUrl": "https://www.youtube.com/watch?v=Z57CtFmRMxA",
+            "notes": "Slow negative, deep stretch"
+          }
+        ]
+      },
+      {
+        "name": "Shoulders",
+        "exercises": [
+          {
+            "name": "Shoulder Press (Machine/DB)",
+            "sets": 3,
+            "reps": "10-12",
+            "videoUrl": "https://www.youtube.com/watch?v=qEwKCR5JCog",
+            "notes": "Don't lock out elbows"
+          },
+          {
+            "name": "Lateral Raises",
+            "sets": 4,
+            "reps": "15-20",
+            "videoUrl": "https://www.youtube.com/watch?v=3VcKaXpzqRo",
+            "notes": "Light weight, high reps, slight lean forward"
+          }
+        ]
+      },
+      {
+        "name": "Triceps",
+        "exercises": [
+          {
+            "name": "Rope Pushdown",
+            "sets": 3,
+            "reps": "12-15",
+            "videoUrl": "https://www.youtube.com/watch?v=vB5OHsJ3EME",
+            "notes": "Spread rope at bottom, squeeze triceps"
+          },
+          {
+            "name": "Overhead Tricep Extension",
+            "sets": 3,
+            "reps": "12-15",
+            "videoUrl": "https://www.youtube.com/watch?v=YbX7Wd8jQ-Q",
+            "notes": "Cable or dumbbell, full stretch"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "PULL",
+    "dayNumbers": [2, 5],
+    "muscleGroups": [
+      {
+        "name": "Back",
+        "exercises": [
+          {
+            "name": "Lat Pulldown",
+            "sets": 4,
+            "reps": "10-12",
+            "videoUrl": "https://www.youtube.com/watch?v=CAwf7n6Luuc",
+            "notes": "Wide grip, pull to upper chest"
+          },
+          {
+            "name": "Seated Cable Row",
+            "sets": 3,
+            "reps": "10-12",
+            "videoUrl": "https://www.youtube.com/watch?v=GZbfZ033f74",
+            "notes": "Squeeze shoulder blades together"
+          },
+          {
+            "name": "Machine Row",
+            "sets": 3,
+            "reps": "10-12",
+            "videoUrl": "https://www.youtube.com/watch?v=roCP6wCXPqo",
+            "notes": "Chest supported, controlled reps"
+          }
+        ]
+      },
+      {
+        "name": "Biceps",
+        "exercises": [
+          {
+            "name": "Dumbbell Curl",
+            "sets": 3,
+            "reps": "10-12",
+            "videoUrl": "https://www.youtube.com/watch?v=ykJmrZ5v0Oo",
+            "notes": "No swinging, full ROM"
+          },
+          {
+            "name": "Hammer Curl",
+            "sets": 3,
+            "reps": "10-12",
+            "videoUrl": "https://www.youtube.com/watch?v=zC3nLlEvin4",
+            "notes": "Neutral grip, hits brachialis"
+          }
+        ]
+      },
+      {
+        "name": "Rear Delts",
+        "exercises": [
+          {
+            "name": "Face Pull",
+            "sets": 3,
+            "reps": "15-20",
+            "videoUrl": "https://www.youtube.com/watch?v=rep-qVOkqgk",
+            "notes": "High rope, external rotation at top"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "LEGS",
+    "dayNumbers": [3, 6],
+    "muscleGroups": [
+      {
+        "name": "Quads",
+        "exercises": [
+          {
+            "name": "Squats (Barbell/Smith)",
+            "sets": 4,
+            "reps": "8-10",
+            "videoUrl": "https://www.youtube.com/watch?v=ultWZbUMPL8",
+            "notes": "Below parallel, drive through heels"
+          },
+          {
+            "name": "Leg Press",
+            "sets": 3,
+            "reps": "10-12",
+            "videoUrl": "https://www.youtube.com/watch?v=IZxyjW7MPJQ",
+            "notes": "Feet shoulder-width, full range"
+          }
+        ]
+      },
+      {
+        "name": "Hamstrings",
+        "exercises": [
+          {
+            "name": "Romanian Deadlift",
+            "sets": 3,
+            "reps": "10-12",
+            "videoUrl": "https://www.youtube.com/watch?v=7j-2w4-P14I",
+            "notes": "Hinge at hips, slight knee bend"
+          },
+          {
+            "name": "Leg Curl",
+            "sets": 3,
+            "reps": "12-15",
+            "videoUrl": "https://www.youtube.com/watch?v=1Tq3QdYUuHs",
+            "notes": "Lying or seated, squeeze at top"
+          }
+        ]
+      },
+      {
+        "name": "Calves & Core",
+        "exercises": [
+          {
+            "name": "Calf Raises",
+            "sets": 4,
+            "reps": "15-20",
+            "videoUrl": "https://www.youtube.com/watch?v=gwLzBJYoWlI",
+            "notes": "Full stretch at bottom, pause at top"
+          },
+          {
+            "name": "Cable Crunches / Planks",
+            "sets": 3,
+            "reps": "15-20 / 45s",
+            "videoUrl": "https://www.youtube.com/watch?v=AV5PmrIPhFo",
+            "notes": "Alternate between crunches and planks"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "RECOVERY",
+    "dayNumbers": [0],
+    "muscleGroups": [
+      {
+        "name": "Active Recovery",
+        "exercises": [
+          {
+            "name": "Light Walking",
+            "sets": 1,
+            "reps": "20-30 min",
+            "notes": "Easy pace, outdoors preferred"
+          },
+          {
+            "name": "Foam Rolling",
+            "sets": 1,
+            "reps": "10-15 min",
+            "videoUrl": "https://www.youtube.com/watch?v=SxQddGfR0yg",
+            "notes": "Quads, hamstrings, upper back, lats"
+          },
+          {
+            "name": "Full Body Stretching",
+            "sets": 1,
+            "reps": "15-20 min",
+            "videoUrl": "https://www.youtube.com/watch?v=sTANio_2E0Q",
+            "notes": "Hold each stretch 30 seconds"
+          },
+          {
+            "name": "Deep Breathing / Meditation",
+            "sets": 1,
+            "reps": "10 min",
+            "notes": "Box breathing: 4s in, 4s hold, 4s out, 4s hold"
+          }
+        ]
+      }
+    ]
+  }
+]

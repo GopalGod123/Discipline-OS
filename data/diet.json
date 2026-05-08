@@ -1,0 +1,87 @@
+[
+  {
+    "time": "08:00",
+    "label": "Breakfast",
+    "items": [
+      "3 whole eggs (scrambled/boiled)",
+      "2 multigrain toast or oats (50g)",
+      "1 glass milk (200ml)",
+      "1 banana"
+    ],
+    "protein": "~30g",
+    "calories": "~450 kcal",
+    "notes": "Eat slowly. No phone while eating."
+  },
+  {
+    "time": "10:30",
+    "label": "Mid-Morning Snack",
+    "items": [
+      "Greek yogurt (200g) or curd",
+      "Handful of peanuts (30g)",
+      "Green tea (optional)"
+    ],
+    "protein": "~15g",
+    "calories": "~200 kcal",
+    "notes": "Light and easy on digestion"
+  },
+  {
+    "time": "13:00",
+    "label": "Lunch",
+    "items": [
+      "1 cup dal (moong/masoor)",
+      "1 cup rice or 2 roti",
+      "Seasonal sabzi",
+      "Small bowl curd/raita",
+      "Side salad"
+    ],
+    "protein": "~25g",
+    "calories": "~550 kcal",
+    "notes": "Moderate portion. Don't overeat. Walk 10 min after."
+  },
+  {
+    "time": "16:30",
+    "label": "Evening Snack",
+    "items": [
+      "Paneer tikka (100g) or soya chunks (50g dry)",
+      "1 fruit (apple/guava)"
+    ],
+    "protein": "~20g",
+    "calories": "~250 kcal",
+    "notes": "Avoid fried snacks or biscuits"
+  },
+  {
+    "time": "17:15",
+    "label": "Pre Workout",
+    "items": [
+      "1 banana",
+      "Black coffee or 1 scoop whey in water"
+    ],
+    "protein": "~25g",
+    "calories": "~180 kcal",
+    "notes": "30 min before gym. Light, quick energy."
+  },
+  {
+    "time": "19:30",
+    "label": "Post Workout",
+    "items": [
+      "1 scoop whey protein (in milk or water)",
+      "1 banana or dates (2-3)"
+    ],
+    "protein": "~28g",
+    "calories": "~250 kcal",
+    "notes": "Within 30 min of workout"
+  },
+  {
+    "time": "20:30",
+    "label": "Dinner",
+    "items": [
+      "Paneer bhurji (150g) or tofu stir-fry",
+      "2 roti or 1 cup rice",
+      "Salad with cucumber, tomato",
+      "Small bowl dal (optional)"
+    ],
+    "protein": "~30g",
+    "calories": "~500 kcal",
+    "notes": "Keep it light. Eat 2.5 hrs before sleep. Walk after."
+  }
+]

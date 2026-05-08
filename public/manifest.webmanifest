@@ -1,0 +1,20 @@
+{
+  "name": "Discipline OS",
+  "short_name": "Discipline",
+  "description": "Personal life operating system — timeline, gym, diet, and discipline tracker.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0a0c",
+  "theme_color": "#0a0a0c",
+  "lang": "en",
+  "categories": ["health", "fitness", "productivity"],
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
