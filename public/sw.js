@@ -1,11 +1,14 @@
-const CACHE_VERSION = "discipline-os-v1";
+const CACHE_VERSION = "discipline-os-v2";
+
+// Trailing slashes match Next static export (trailingSlash: true)
 const APP_SHELL = [
   "/",
-  "/gym",
-  "/diet",
-  "/dashboard",
-  "/settings",
+  "/gym/",
+  "/diet/",
+  "/dashboard/",
+  "/settings/",
   "/manifest.webmanifest",
+  "/icons/icon.svg",
 ];
 
 self.addEventListener("install", (event) => {
@@ -32,46 +35,36 @@ self.addEventListener("activate", (event) => {
   );
 });
 
-async function staleWhileRevalidate(request) {
-  const cache = await caches.open(CACHE_VERSION);
-  const cached = await cache.match(request);
-
-  const networkFetch = fetch(request).then(async (response) => {
-    try {
-      if (response && response.ok) {
-        cache.put(request, response.clone());
-      }
-    } catch {
-      // ignore cache put errors
+/** Network-first: avoids stale HTML/JS mismatch after Vercel redeploys (mobile white-screen crashes). */
+async function networkFirst(request) {
+  try {
+    const response = await fetch(request);
+    if (response && response.ok && request.method === "GET") {
+      const cache = await caches.open(CACHE_VERSION);
+      cache.put(request, response.clone()).catch(() => undefined);
     }
     return response;
-  });
-
-  return cached ?? (await networkFetch);
+  } catch {
+    const cached = await caches.match(request);
+    if (cached) return cached;
+    if (request.mode === "navigate") {
+      return (await caches.match("/")) || Response.error();
+    }
+    return Response.error();
+  }
 }
 
 self.addEventListener("fetch", (event) => {
   const { request } = event;
   const url = new URL(request.url);
 
-  if (
-    request.method !== "GET" ||
-    url.origin !== self.location.origin
-  ) {
+  if (request.method !== "GET" || url.origin !== self.location.origin) {
     return;
   }
 
-  if (request.mode === "navigate") {
-    event.respondWith(staleWhileRevalidate(request));
-    return;
-  }
-
-  if (
-    url.pathname.endsWith(".js") ||
-    url.pathname.endsWith(".css") ||
-    url.pathname.endsWith(".svg")
-  ) {
-    event.respondWith(staleWhileRevalidate(request));
+  // Only handle navigations and manifest; let the browser cache hashed Next chunks normally
+  if (request.mode === "navigate" || url.pathname === "/manifest.webmanifest") {
+    event.respondWith(networkFirst(request));
   }
 });
 

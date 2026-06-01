@@ -19,17 +19,26 @@ function getTodayGymIndex(): number {
 
 export default function GymPage() {
   const [activeIdx, setActiveIdx] = useState(getTodayGymIndex);
-  const activeDay = gymDays[activeIdx];
+  const activeDay = gymDays[activeIdx] ?? gymDays[0];
   const today = store.formatDate(new Date());
 
-  const { gymLog, toggleExercise } = useGymLog(today, activeDay.label);
+  const { gymLog, toggleExercise } = useGymLog(today, activeDay?.label ?? "REST");
 
   const progress = useMemo(() => {
+    if (!activeDay) return { total: 0, done: 0, pct: 0 };
     const allExercises = activeDay.muscleGroups.flatMap((mg) => mg.exercises);
     const total = allExercises.length;
     const done = allExercises.filter((ex) => gymLog.completed[ex.name]).length;
     return { total, done, pct: total > 0 ? Math.round((done / total) * 100) : 0 };
   }, [activeDay, gymLog.completed]);
+
+  if (!activeDay) {
+    return (
+      <div className="py-12 text-center text-sm text-zinc-500">
+        Gym plan data is missing. Check <code className="text-zinc-400">data/gym.json</code>.
+      </div>
+    );
+  }
 
   return (
     <div className="space-y-5 pb-6">

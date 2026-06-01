@@ -13,7 +13,12 @@ export function isSupported(): boolean {
 }
 
 export function isGranted(): boolean {
-  return isSupported() && Notification.permission === "granted";
+  if (!isSupported()) return false;
+  try {
+    return Notification.permission === "granted";
+  } catch {
+    return false;
+  }
 }
 
 export function showNotification(title: string, body: string): void {

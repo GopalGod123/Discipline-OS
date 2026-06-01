@@ -20,7 +20,11 @@ export function useNotifications(blocks: ScheduleBlock[]) {
       setPermission("unsupported");
       return;
     }
-    setPermission(Notification.permission as "granted" | "denied" | "default");
+    try {
+      setPermission(Notification.permission as "granted" | "denied" | "default");
+    } catch {
+      setPermission("unsupported");
+    }
   }, []);
 
   useEffect(() => {

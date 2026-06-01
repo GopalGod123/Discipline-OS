@@ -2,6 +2,7 @@
 
 import type { PropsWithChildren } from "react";
 import { BottomNav } from "@/components/BottomNav";
+import { ErrorBoundary } from "@/components/ErrorBoundary";
 import { RegisterServiceWorker } from "@/components/RegisterServiceWorker";
 
 export function Providers({ children }: PropsWithChildren) {
@@ -15,7 +16,7 @@ export function Providers({ children }: PropsWithChildren) {
           <div className="absolute left-0 top-1/2 h-[300px] w-[300px] rounded-full bg-purple-500/[0.04] blur-[100px]" />
         </div>
         <main className="relative mx-auto w-full max-w-2xl animate-fade-in px-4 pt-4 sm:px-6 md:px-8 md:pt-8">
-          {children}
+          <ErrorBoundary>{children}</ErrorBoundary>
         </main>
       </div>
       <BottomNav />

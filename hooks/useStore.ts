@@ -4,11 +4,21 @@ import { useCallback, useEffect, useState } from "react";
 import { store } from "@/lib/store";
 import type { DayLog, GymLog } from "@/lib/types";
 
+function emptyLog(date: string): DayLog {
+  return { date, completed: {}, bloating: null, waterGlasses: 0 };
+}
+
+function emptyGym(date: string, dayLabel: string): GymLog {
+  return { date, dayLabel, completed: {} };
+}
+
 export function useDayLog(date: string) {
-  const [log, setLog] = useState<DayLog>(() => store.getDayLog(date));
+  const [log, setLog] = useState<DayLog>(() => emptyLog(date));
+  const [ready, setReady] = useState(false);
 
   useEffect(() => {
     setLog(store.getDayLog(date));
+    setReady(true);
   }, [date]);
 
   const patchLog = useCallback(
@@ -28,22 +38,20 @@ export function useDayLog(date: string) {
     [date, patchLog],
   );
 
-  return { log, patchLog, toggleTask };
+  return { log, patchLog, toggleTask, ready };
 }
 
 export function useGymLog(date: string, dayLabel: string) {
-  const [gymLog, setGymLog] = useState<GymLog>(
-    () => store.getGymLog(date) ?? { date, dayLabel, completed: {} },
-  );
+  const [gymLog, setGymLog] = useState<GymLog>(() => emptyGym(date, dayLabel));
 
   useEffect(() => {
     const existing = store.getGymLog(date);
-    setGymLog(existing ?? { date, dayLabel, completed: {} });
+    setGymLog(existing ?? emptyGym(date, dayLabel));
   }, [date, dayLabel]);
 
   const toggleExercise = useCallback(
     (exerciseName: string) => {
-      const current = store.getGymLog(date) ?? { date, dayLabel, completed: {} };
+      const current = store.getGymLog(date) ?? emptyGym(date, dayLabel);
       const newVal = !current.completed[exerciseName];
       const updated = store.saveGymLog(date, dayLabel, exerciseName, newVal);
       setGymLog(updated);

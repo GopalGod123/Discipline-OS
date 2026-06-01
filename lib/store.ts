@@ -18,12 +18,20 @@ function get<T>(k: string): T | null {
 
 function set<T>(k: string, value: T): void {
   if (typeof window === "undefined") return;
-  localStorage.setItem(key(k), JSON.stringify(value));
+  try {
+    localStorage.setItem(key(k), JSON.stringify(value));
+  } catch {
+    // Private mode / quota — app should not crash on mobile Safari
+  }
 }
 
 function remove(k: string): void {
   if (typeof window === "undefined") return;
-  localStorage.removeItem(key(k));
+  try {
+    localStorage.removeItem(key(k));
+  } catch {
+    //
+  }
 }
 
 // ─── Date index ───────────────────────────────────────────
