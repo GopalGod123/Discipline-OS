@@ -20,6 +20,7 @@ function rmRel(...parts) {
 }
 
 rmRel(".next");
+rmRel("out");
 rmRel("node_modules", ".cache");
 
-console.log("Clean done. Run: npm run dev");
+console.log("Clean done. Stop any running `npm run dev` first, then: npm run dev");

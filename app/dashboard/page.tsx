@@ -1,5 +1,6 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import { useMemo } from "react";
 import {
   LayoutDashboard,
@@ -16,6 +17,15 @@ import { ProgressRing } from "@/components/ProgressRing";
 import { StatCard } from "@/components/StatCard";
 import { WeightChart } from "@/components/WeightChart";
 import { HistoryList } from "@/components/HistoryList";
+const GymStatsPanel = dynamic(
+  () => import("@/components/GymStatsPanel").then((m) => m.GymStatsPanel),
+  {
+    ssr: false,
+    loading: () => (
+      <div className="h-32 animate-pulse rounded-2xl border border-white/[0.04] bg-white/[0.02]" />
+    ),
+  },
+);
 import { useTodaySchedule } from "@/hooks/useSchedule";
 import { useDayLog } from "@/hooks/useStore";
 import { store } from "@/lib/store";
@@ -114,6 +124,9 @@ export default function DashboardPage() {
           color={bloatingInfo?.color ?? "text-zinc-500"}
         />
       </div>
+
+      {/* Gym workouts — monthly exercise history */}
+      <GymStatsPanel />
 
       {/* Weight */}
       <div className="space-y-3">

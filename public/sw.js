@@ -1,12 +1,11 @@
-const CACHE_VERSION = "discipline-os-v2";
+const CACHE_VERSION = "discipline-os-v3";
 
-// Trailing slashes match Next static export (trailingSlash: true)
 const APP_SHELL = [
   "/",
-  "/gym/",
-  "/diet/",
-  "/dashboard/",
-  "/settings/",
+  "/gym",
+  "/diet",
+  "/dashboard",
+  "/settings",
   "/manifest.webmanifest",
   "/icons/icon.svg",
 ];

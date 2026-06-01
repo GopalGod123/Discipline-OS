@@ -1,21 +1,13 @@
 import type { NextConfig } from "next";
-import { PHASE_PRODUCTION_BUILD } from "next/constants";
 
 /**
- * `output: "export"` with `next dev` can break the dev client (SegmentViewNode / RSC manifest).
- * Enable static export only during the production build so `next dev` stays in normal app mode.
+ * Server deployment (Vercel serverless) so /app/api route handlers + Mongoose work.
+ * Static export was removed because it cannot run server-side DB operations.
  */
-export default function nextConfig(phase: string): NextConfig {
-  const config: NextConfig = {
-    images: {
-      unoptimized: true,
-    },
-  };
+const nextConfig: NextConfig = {
+  images: {
+    unoptimized: true,
+  },
+};
 
-  if (phase === PHASE_PRODUCTION_BUILD) {
-    config.output = "export";
-    config.trailingSlash = true;
-  }
-
-  return config;
-}
+export default nextConfig;

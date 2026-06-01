@@ -3,16 +3,17 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "dev:turbo": "next dev --turbopack",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "dev:turbo": "node init && next dev --turbopack",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint",
     "clean": "node scripts/clean.mjs",
-    "dev:fresh": "npm run clean && next dev"
+    "dev:fresh": "node init && node scripts/dev-fresh.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.14.0",
+    "mongoose": "^9.6.3",
     "next": "^15.1.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"

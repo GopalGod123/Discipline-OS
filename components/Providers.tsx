@@ -4,10 +4,12 @@ import type { PropsWithChildren } from "react";
 import { BottomNav } from "@/components/BottomNav";
 import { ErrorBoundary } from "@/components/ErrorBoundary";
 import { RegisterServiceWorker } from "@/components/RegisterServiceWorker";
+import { RestTimerProvider } from "@/features/gym/timer/RestTimerProvider";
+import { RestTimerBar } from "@/features/gym/components/RestTimerBar";
 
 export function Providers({ children }: PropsWithChildren) {
   return (
-    <>
+    <RestTimerProvider>
       <div className="relative min-h-dvh pb-24">
         {/* Ambient gradient orbs */}
         <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
@@ -19,8 +21,9 @@ export function Providers({ children }: PropsWithChildren) {
           <ErrorBoundary>{children}</ErrorBoundary>
         </main>
       </div>
+      <RestTimerBar />
       <BottomNav />
       <RegisterServiceWorker />
-    </>
+    </RestTimerProvider>
   );
 }

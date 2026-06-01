@@ -1,12 +1,4 @@
 {
-  "buildCommand": "npm run build",
-  "outputDirectory": "out",
-  "framework": null,
-  "trailingSlash": true,
-  "rewrites": [
-    { "source": "/gym", "destination": "/gym/" },
-    { "source": "/diet", "destination": "/diet/" },
-    { "source": "/dashboard", "destination": "/dashboard/" },
-    { "source": "/settings", "destination": "/settings/" }
-  ]
+  "framework": "nextjs",
+  "buildCommand": "npm run build"
 }
